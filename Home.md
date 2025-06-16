@@ -19,7 +19,7 @@ Welcome to BGPSimulator! One of the worlds leading Python BGP security simulator
 
 With BGPSimulator, you can simulate the entire internet topology on your laptop. You can program your own security policies & attacks, use the topology for custom analysis, use real-world ROV data, etc. BGPSimulator also comes with a custom test suite that allows for easy testing of security protocols. We support [more than 20 policies](https://github.com/jfuruness/bgpsimulator/wiki/Routing-Policies) including ROV, ASPA,  and ASRA.
 
-If you're looking for changes from BGPy (the prior version) or for an in depth tutorial as to the features, and how to use BGPSimulator, I highly recommend the [tutorial](https://github.com/jfuruness/bgpsimulator/wiki/Tutorial).
+If you're looking for changes from BGPy (the prior version), be sure to check out the walkthrough XXXX link here, or for an in depth tutorial as to the features, and how to use BGPSimulator, I highly recommend the [tutorial](https://github.com/jfuruness/bgpsimulator/wiki/Tutorial).
 
 BGPSimulator now comes with a corresponding front-end for interactive BGP visualizations that you can share [BGPSimulator.com](https://www.bgpsimulator.com). BGPSimulator.com XXX link here can also run all the simulations that this package can run, as it contains this simulator in a WASM binary and runs on the client side. The corresponding Rust package for this can be found at XXX link here
 
@@ -27,6 +27,7 @@ If you're looking to cite BGPSimulator or check out the use cases, you can find 
 
 ##### Table of Contents
 
+* [Walkthrough and BGPy changes](https://github.com/jfuruness/bgpsimulator/wiki/Walkthrough)
 * [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
 * [Citations and Use Cases](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases)
 * [Installation](https://github.com/jfuruness/bgpy/wiki/Installation)

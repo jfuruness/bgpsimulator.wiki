@@ -1,0 +1,38 @@
+![PyPI Downloads](https://static.pepy.tech/badge/bgpsimulator)
+[![PyPI version](https://badge.fury.io/py/bgpy_pkg.svg)](https://badge.fury.io/py/bgpsimulator)
+![PyPy](https://img.shields.io/badge/PyPy-7.3.17-blue)
+[![PyPI - Python Version](https://img.shields.io/pypi/pyversions/bgpsimulator)](https://pypi.org/project/bgpsimulator/)
+![Tests](https://github.com/jfuruness/bgpsimulator/actions/workflows/tests.yml/badge.svg)
+![Linux](https://img.shields.io/badge/os-Linux-blue.svg)
+![macOS Intel](https://img.shields.io/badge/os-macOS_Intel-lightgrey.svg)
+![macOS ARM](https://img.shields.io/badge/os-macOS_ARM-lightgrey.svg)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+[![Checked with mypy](https://img.shields.io/badge/mypy-checked-2A6DBA.svg)](http://mypy-lang.org/)
+[![Imports: isort](https://img.shields.io/badge/%20imports-isort-%231674b1?style=flat&labelColor=ef8336)](https://pycqa.github.io/isort/)
+[![Pylint](https://img.shields.io/badge/linting-pylint-yellowgreen)](https://github.com/pylint-dev/pylint/tree/main)
+[![try/except style: tryceratops](https://img.shields.io/badge/try%2Fexcept%20style-tryceratops%20%F0%9F%A6%96%E2%9C%A8-black)](https://github.com/guilatrova/tryceratops)
+
+### If you like the repo, it would be awesome if you could add a star to it! It really helps out the visibility. Also for any questions we'd love to hear from you at jfuruness@gmail.com
+
+Welcome to BGPSimulator! One of the worlds leading Python BGP security simulators. You're in good company; this simulator (and previous iterations of it) have been used by teams all around the world, including NIST. BGPSimulator is also [peer-reviewed research](https://dl.acm.org/doi/fullHtml/10.1145/3607505.3607509) and has been featured in [several publications](https://github.com/jfuruness/bgpsimulator/wiki/Citations-and-Use-Cases), with many more ongoing.
+
+With BGPSimulator, you can simulate the entire internet topology on your laptop. You can program your own security policies & attacks, use the topology for custom analysis, use real-world ROV data, etc. BGPSimulator also comes with a custom test suite that allows for easy testing of security protocols. We support [more than 20 policies](https://github.com/jfuruness/bgpsimulator/wiki/Routing-Policies) including ROV, ASPA,  and ASRA.
+
+If you're looking for changes from BGPy (the prior version) or for an in depth tutorial as to the features, and how to use BGPSimulator, I highly recommend the [tutorial](https://github.com/jfuruness/bgpsimulator/wiki/Tutorial).
+
+BGPSimulator now comes with a corresponding front-end for interactive BGP visualizations that you can share [BGPSimulator.com](https://www.bgpsimulator.com). BGPSimulator.com XXX link here can also run all the simulations that this package can run, as it contains this simulator in a WASM binary and runs on the client side. The corresponding Rust package for this can be found at XXX link here
+
+If you're looking to cite BGPSimulator or check out the use cases, you can find that [here](https://github.com/jfuruness/bgpsimulator/wiki/Citations-and-Use-Cases). If you end up citing BGPSimulator please let us know and we'll add you to the list :)
+
+##### Table of Contents
+
+* [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
+* [Citations and Use Cases](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases)
+* [Installation](https://github.com/jfuruness/bgpy/wiki/Installation)
+* [Testing](https://github.com/jfuruness/bgpy/wiki/Testing)
+* [Development/Contributing](https://github.com/jfuruness/bgpy/wiki/Development-Contributing)
+* [History](https://github.com/jfuruness/bgpy/wiki/History)
+* [Credits](https://github.com/jfuruness/bgpy/wiki/Credits)
+* [License](https://github.com/jfuruness/bgpy/blob/master/LICENSE)
+* [FAQ](https://github.com/jfuruness/bgpy/wiki/FAQ)
